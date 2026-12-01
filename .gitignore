@@ -1,0 +1,8 @@
+# never commit firmware or flash dumps
+*.bin
+*.rom
+*.efi
+*.rpm
+*.compsig
+pkg/
+__pycache__/
